@@ -1,0 +1,5 @@
+RewriteEngine On
+
+Options -Indexes
+RewriteRule ^dtprAPI ./API/request.php [NC,L]
+RewriteRule ^settings ./API/get_settings.php [NC,L]
